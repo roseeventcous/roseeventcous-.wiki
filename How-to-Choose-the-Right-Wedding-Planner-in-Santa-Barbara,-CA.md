@@ -1,8 +1,6 @@
 > _**Choosing the right wedding planner in Santa Barbara, CA, involves defining your vision and budget, checking local experience, comparing services, reviewing testimonials, and evaluating communication. Carefully examining packages and contracts helps ensure a smooth planning process and a memorable wedding celebration tailored to your preferences.**_
 
-![alt](
-<img width="2590" height="1730" alt="imgi_24_3588c1_35a4753385f74ef5865dfb5ee355049d~mv2" src="https://github.com/user-attachments/assets/00a52f26-661f-4c71-8e09-d52b8e8c643d" />
-)
+![alt](https://static.wixstatic.com/media/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg/v1/fill/w_518,h_346,q_90,enc_avif,quality_auto/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg%201x,%20https://static.wixstatic.com/media/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg/v1/fill/w_1036,h_692,q_90,enc_avif,quality_auto/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg%202x,%20https://static.wixstatic.com/media/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg/v1/fill/w_1554,h_1038,q_90,enc_avif,quality_auto/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg%203x,%20https://static.wixstatic.com/media/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg/v1/fill/w_2072,h_1384,q_90,enc_avif,quality_auto/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg%204x,%20https://static.wixstatic.com/media/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg/v1/fill/w_2590,h_1730,q_90,enc_avif,quality_auto/3588c1_35a4753385f74ef5865dfb5ee355049d~mv2.jpg%205x)
 
 Planning a wedding involves countless details, from selecting the perfect venue to coordinating vendors and managing the event timeline. Hiring a professional _**[Wedding Planner Santa Barbara CA](https://www.roseeventco.com/)**_ can make the process more organized and enjoyable. Whether you envision a beachfront ceremony, a romantic garden wedding, or an elegant vineyard celebration, the right planner can help transform your ideas into a memorable experience. _**[Call Now](tel:7144218130)**_ to discuss your wedding vision and discover how professional planning can make your special day stress-free and memorable.
 
@@ -44,9 +42,7 @@ Before making a final decision, compare pricing, deliverables, payment schedules
 
 Choosing the right wedding planner requires careful research, clear priorities, and open communication. By evaluating experience, services, testimonials, and pricing, you can find a professional who understands your vision and helps create a seamless celebration. A knowledgeable Santa Barbara wedding coordinator can also provide valuable support when you need help managing the final arrangements.
 
-![alt](
-<img width="2855" height="2016" alt="imgi_14_3588c1_db91eed85e924f0db7712934b1f6fec9~mv2" src="https://github.com/user-attachments/assets/18b6ae52-e8d6-4f69-b11c-ebb220d25781" />
-)
+![alt](https://static.wixstatic.com/media/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg/v1/fill/w_657,h_464,q_90,enc_avif,quality_auto/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg%201x,%20https://static.wixstatic.com/media/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg/v1/fill/w_1314,h_928,q_90,enc_avif,quality_auto/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg%202x,%20https://static.wixstatic.com/media/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg/v1/fill/w_1971,h_1392,q_90,enc_avif,quality_auto/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg%203x,%20https://static.wixstatic.com/media/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg/v1/fill/w_2628,h_1856,q_90,enc_avif,quality_auto/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg%204x,%20https://static.wixstatic.com/media/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg/v1/fill/w_2855,h_2016,q_90,enc_avif,quality_auto/3588c1_db91eed85e924f0db7712934b1f6fec9~mv2.jpg%205x)
 
 **Call to Action**
 
